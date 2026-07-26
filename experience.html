@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Experience — Pranay V</title>
+<meta name="description" content="Three internships across healthcare, industrial IoT, and applied AI — Pranay V's professional experience in full detail.">
+<meta name="theme-color" content="#0a0e1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0e1a'/%3E%3Crect x='30' y='30' width='40' height='40' rx='3' fill='none' stroke='%2300e5ff' stroke-width='5'/%3E%3Crect x='43' y='43' width='14' height='14' fill='%2300e5ff'/%3E%3Cg stroke='%2300e5ff' stroke-width='5'%3E%3Cline x1='30' y1='42' x2='14' y2='42'/%3E%3Cline x1='30' y1='58' x2='14' y2='58'/%3E%3Cline x1='70' y1='42' x2='86' y2='42'/%3E%3Cline x1='70' y1='58' x2='86' y2='58'/%3E%3Cline x1='42' y1='30' x2='42' y2='14'/%3E%3Cline x1='58' y1='30' x2='58' y2='14'/%3E%3Cline x1='42' y1='70' x2='42' y2='86'/%3E%3Cline x1='58' y1='70' x2='58' y2='86'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@latest/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@latest/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@latest/dist/vanilla-tilt.min.js"></script>
+</head>
+<body>
+<noscript><style>#loader{display:none!important;}[data-reveal]{opacity:1!important;transform:none!important;}#cursor-dot,#cursor-ring,#progress-bar{display:none!important;}</style></noscript>
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="page-transition" aria-hidden="true"></div>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-chip"></div>
+  <div class="loader-text"><span id="loader-msg">booting_systems</span><span class="cursor-blink">_</span></div>
+</div>
+<div id="cursor-dot" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
+<div id="progress-bar" role="progressbar" aria-hidden="true"></div>
+
+<nav id="navbar" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Pranay V, home"><span class="dot" aria-hidden="true"></span>PRANAY.V</a>
+    <div class="nav-links">
+      <a href="experience.html" class="is-current">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="index.html#contact" class="btn btn-primary" style="padding:0.6em 1.3em;font-size:0.82rem;">Let's Talk</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </div>
+</nav>
+<div id="mobile-menu" aria-hidden="true">
+  <a href="experience.html">Experience</a>
+  <a href="projects.html">Projects</a>
+  <a href="certifications.html">Certifications</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<main id="main">
+  <header class="page-header">
+    <div class="page-header-accent" aria-hidden="true"></div>
+    <svg class="page-header-trace" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40 L200 40 L240 15 L320 15 L360 45 L500 45 L540 20 L700 20 L740 50 L900 50 L940 25 L1200 25" fill="none" stroke="#00e5ff" stroke-width="2"/>
+    </svg>
+    <div class="section-inner">
+      <a href="index.html" class="back-home-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:14px;height:14px;"><path stroke-linecap="round" stroke-linejoin="round" d="m11 17-5-5 5-5m-5 5h12"/></svg>
+        Back to Home
+      </a>
+      <p class="page-kicker">/ EXPERIENCE</p>
+      <h1 class="page-title">Where I've Worked</h1>
+      <p class="page-lead">Three internships across healthcare, industrial IoT, and applied AI — each one shipping real hardware talking to real software, not just a prototype on a desk.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:var(--space-lg);" aria-label="Internship timeline">
+    <div class="section-inner">
+      <div class="timeline" id="experience-timeline" data-reveal></div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="container footer-inner">
+    <p class="footer-sig"><span class="dot" aria-hidden="true"></span>Designed &amp; built by Pranay V &copy; <span id="footer-year"></span></p>
+    <button id="back-to-top" aria-label="Back to top">Back to top<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></button>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
